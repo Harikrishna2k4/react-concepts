@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+    * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  margin: 0;
+}
+h2 {
+  color: rgb(0, 0, 0) !important;
+}
+
+.calculator {
+  background-color: #00606f;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 320px;
+
+  margin: 0 auto;   /* <-- centers horizontally */
+}
+
+.equal {
+  grid-column: 4;
+  grid-row: 4 / span 2;
+  height: 150px;
+  background-color: rgb(0, 196, 0);
+  color: white;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  background-color: #30a6c4;
+  color: #000000;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  pointer-events: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+button {
+  padding: 20px;
+  font-size: 25px;
+  cursor: pointer;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffffff;
+  transition: 0.2s;
+  color: rgb(0, 0, 0);
+  height: 70px;
+}
+
+button:hover {
+  background-color: #a9a9a9;
+}
+
+button.operator {
+  background-color: #ff9500;
+  color: #722d2d;
+}
+
+button.operator:hover {
+  background-color: #e08500;
+}
+
+button.clear {
+  background-color: #ff3b30;
+  color: #fff;
+}
+
+button.clear:hover {
+  background-color: #d32f2f;
+}
+</style>
+
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
